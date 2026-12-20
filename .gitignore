@@ -1,0 +1,41 @@
+# Python and notebooks
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+# Credentials, local settings and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+secrets.json
+# Raw and derived source code stays local even when license permits sharing
+data/raw/*
+!data/raw/README.md
+data/cleaned/cleaned_source_sample.csv
+# Regenerated outputs stay separate from checked-in evidence
+results/milestone_1/reproduced/
+# Large inputs or temporary archives
+*.tar.gz
+*.tgz
+*.zip
+*.parquet
+*.pkl
+*.joblib
+*.tmp
+*.bak
+*.log
