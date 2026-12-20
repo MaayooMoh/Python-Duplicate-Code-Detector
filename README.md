@@ -66,7 +66,7 @@ Python-Duplicate-Code-Detector/
 │       ├── tables/            # computed evidence
 │       └── cleaning_log.csv
 ├── docs/                      # data card, source/license, findings, collaboration
-├── scripts/publish.ps1        # one-time owner publication helper
+├── scripts/publish.py         # one-time owner publication helper
 ├── requirements.txt
 ├── .gitattributes
 ├── .gitignore
@@ -110,3 +110,17 @@ The relocated notebook was tested in a fresh in-process Python 3.12 Jupyter kern
 ## License and data integrity
 
 See [CDLA-Permissive 2.0](docs/CDLA-Permissive-2.0.txt). The original dataset and recovered code stay local to avoid unnecessary public redistribution of programmer source. Frozen record IDs and derived numerical evidence are included. The original archive is not edited. The project contains no credentials or artificial code samples.
+
+## Owner: one-time publication
+
+The starter package includes the actual new Git repository and its history. Remote publication requires authentication on the owner's computer. Do not upload the ZIP file itself to GitHub.
+
+Install Git and [GitHub CLI](https://cli.github.com/) if needed, extract the package, open a terminal in the project folder, and run:
+
+```powershell
+gh auth login --hostname github.com --git-protocol https --web
+gh auth status
+py scripts/publish.py
+```
+
+Choose the `MaayooMoh` account. The helper verifies the account, requires a clean main branch, refuses existing remotes/repositories, creates a new public repository, pushes main/develop and the milestone tag, and checks the remote refs, visibility and default branch. Do not retry blindly if any operation fails after creation; inspect the repository first. No credentials are placed in Git. On other platforms use `python3 scripts/publish.py`.
