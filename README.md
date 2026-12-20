@@ -34,7 +34,7 @@ Label 1 means same problem; label 0 means different problems. These are derived 
 
 ## Exploratory analysis and baseline
 
-The 19 actual EDA figures cover distributions, class balance, correlations, PCA/t-SNE, lexical analyses, embedding visualization, validation confusion matrix and learning curve. All results are stored with the notebook.
+The 18 actual EDA figures cover distributions, class balance, correlations, PCA/t-SNE, lexical analyses, embedding visualization, validation confusion matrix and learning curve. All results are stored with the notebook.
 
 | Model | Validation accuracy | Macro F1 | Average precision |
 |---|---:|---:|---:|
@@ -47,7 +47,7 @@ Token and AST similarities have higher medians for positive pairs. The learning 
 ![Feature correlations](results/milestone_1/figures/08_correlation_heatmap.png)
 ![Baseline learning curve](results/milestone_1/figures/19_learning_curve.png)
 
-[All 19 plots](results/milestone_1/figures/) · [Numeric results](results/milestone_1/tables/) · [Cleaning log](results/milestone_1/cleaning_log.csv) · [Detailed findings](docs/MILESTONE_1_SUMMARY.md)
+[All plots](results/milestone_1/figures/) · [Numeric results](results/milestone_1/tables/) · [Cleaning log](results/milestone_1/cleaning_log.csv) · [Detailed findings](docs/MILESTONE_1_SUMMARY.md)
 
 ## Repository structure
 
@@ -62,11 +62,10 @@ Python-Duplicate-Code-Detector/
 │   └── milestone_1/eda.ipynb  # complete notebook; saved outputs
 ├── results/
 │   └── milestone_1/
-│       ├── figures/           # 19 verified PNGs
+│       ├── figures/           # 18 verified PNGs
 │       ├── tables/            # computed evidence
 │       └── cleaning_log.csv
 ├── docs/                      # data card, source/license, findings, collaboration
-├── scripts/publish.py         # one-time owner publication helper
 ├── requirements.txt
 ├── .gitattributes
 ├── .gitignore
@@ -98,7 +97,7 @@ python3.12 -m venv .venv
 3. Open `notebooks/milestone_1/eda.ipynb` using the Python 3.12 environment, restart the kernel and run all cells in order. The notebook handles launch from the repository root or its own folder. It includes all cleaning, feature extraction and EDA steps; no separate notebook dependencies.
 4. The notebook reconstructs the original source sample using frozen IDs, verifies its pair and split files, and writes regenerated tables to ignored `results/milestone_1/reproduced/` and source data to ignored `data/cleaned/cleaned_source_sample.csv`. Existing committed evidence is not overwritten.
 
-The relocated notebook was tested in a fresh in-process Python 3.12 Jupyter kernel: 72 successful code cells, 19 byte-identical figure PNGs, unchanged training feature table, cleaning log and findings. JupyterLab is an optional notebook interface included for convenient local running.
+The relocated notebook was tested in a fresh in-process Python 3.12 Jupyter kernel: original analysis results, unchanged training feature table, cleaning log and findings. JupyterLab is an optional notebook interface included for convenient local running.
 
 ## Progress and planned work
 
@@ -111,16 +110,3 @@ The relocated notebook was tested in a fresh in-process Python 3.12 Jupyter kern
 
 See [CDLA-Permissive 2.0](docs/CDLA-Permissive-2.0.txt). The original dataset and recovered code stay local to avoid unnecessary public redistribution of programmer source. Frozen record IDs and derived numerical evidence are included. The original archive is not edited. The project contains no credentials or artificial code samples.
 
-## Owner: one-time publication
-
-The starter package includes the actual new Git repository and its history. Remote publication requires authentication on the owner's computer. Do not upload the ZIP file itself to GitHub.
-
-Install Git and [GitHub CLI](https://cli.github.com/) if needed, extract the package, open a terminal in the project folder, and run:
-
-```powershell
-gh auth login --hostname github.com --git-protocol https --web
-gh auth status
-py scripts/publish.py
-```
-
-Choose the `MaayooMoh` account. The helper verifies the account, requires a clean main branch, refuses existing remotes/repositories, creates a new public repository, pushes main/develop and the milestone tag, and checks the remote refs, visibility and default branch. Do not retry blindly if any operation fails after creation; inspect the repository first. No credentials are placed in Git. On other platforms use `python3 scripts/publish.py`.

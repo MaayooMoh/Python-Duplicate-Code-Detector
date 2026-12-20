@@ -21,7 +21,7 @@ Download the exact archive into `data/raw/`. Do not extract it or execute the so
 
 ## License and public distribution
 
-IBM's CodeNet dataset is under CDLA-Permissive 2.0. The full [license text](CDLA-Permissive-2.0.txt) and [original license PDF](CDLA-Permissive-2.0.pdf) are included. The mirror advertises Apache-2.0 metadata; that metadata does not replace attribution to the original dataset or its CDLA terms. The CDLA permits sharing data when the agreement accompanies it, and permits sharing computational results. This project adopts a conservative data-minimization policy: raw and recovered programmer source are ignored by Git, whereas pair IDs, split IDs, numeric derived features and aggregate results are included with attribution and the license. Do not force-add ignored source files.
+IBM's CodeNet dataset is under CDLA-Permissive 2.0. The full [license text](CDLA-Permissive-2.0.txt) are included. The mirror advertises Apache-2.0 metadata; that metadata does not replace attribution to the original dataset or its CDLA terms. The CDLA permits sharing data when the agreement accompanies it, and permits sharing computational results. This project adopts a conservative data-minimization policy: raw and recovered programmer source are ignored by Git, whereas pair IDs, split IDs, numeric derived features and aggregate results are included with attribution and the license. Do not force-add ignored source files.
 
 No code from the original archive is executed. No student identity or credentials are required for the analysis. No license is asserted for the team's own code unless the team explicitly chooses one.
 
