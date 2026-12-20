@@ -1,0 +1,9 @@
+{
+  "problems in more than one split": 0,
+  "source files in more than one split": 0,
+  "exact code hashes in more than one split": 0,
+  "reformatted code in more than one split": 0,
+  "pairs whose problem is in another split": 0,
+  "pair IDs shared by train and validation": 0,
+  "test rows used for training or tuning": 0
+}
