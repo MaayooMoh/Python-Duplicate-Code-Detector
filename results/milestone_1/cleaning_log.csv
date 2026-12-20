@@ -1,0 +1,10 @@
+stage,issue,before,rows_removed,after,action
+source,Empty or undecodable,240000,0,240000,Exclude; original retained
+source,AST parse failure,240000,4379,235621,Exclude for Python 3 AST compatibility
+source,Exact code across different problems,235621,28,235593,"Quarantine ambiguous records, not valid positive pairs"
+source,Repeated submission records,235593,0,235593,Remove repeated submission IDs only; keep authentic same-code positives
+pair,Missing IDs or invalid/inconsistent label,20000,0,20000,Exclude; never silently relabel
+pair,Repeated ordered pair,20000,0,20000,Keep one observation of the same pair
+pair,Reversed duplicate,20000,0,20000,Keep one orientation only
+pair,Self-pair,20000,0,20000,Exclude self-pairs; keep genuine distinct submissions
+training feature,"IQR extremes (reviewed, none removed)",14000,0,14000,Retain valid extremes; feature-level flags overlap
