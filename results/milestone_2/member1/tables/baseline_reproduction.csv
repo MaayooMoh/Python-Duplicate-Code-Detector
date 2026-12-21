@@ -1,3 +1,0 @@
-model,accuracy,macro_precision,macro_recall,macro_f1,average_precision,milestone_1_macro_f1
-Dummy,0.5,0.25,0.5,0.3333333333333333,0.5,0.3333
-Logistic Regression,0.789,0.7897243107769424,0.7889999999999999,0.788868042526579,0.8821576744764347,0.7889
