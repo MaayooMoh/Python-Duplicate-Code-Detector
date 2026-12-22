@@ -1,0 +1,35 @@
+{
+  "parameters": {
+    "Gradient Boosting": {
+      "n_estimators": 120,
+      "learning_rate": 0.05,
+      "max_depth": 3,
+      "subsample": 0.85
+    },
+    "MLP": {
+      "hidden_layer_sizes": [
+        32
+      ],
+      "alpha": 0.0001,
+      "learning_rate_init": 0.003
+    }
+  },
+  "features": [
+    "char_length_diff",
+    "mean_lines",
+    "line_count_diff",
+    "token_jaccard",
+    "ast_node_jaccard",
+    "mean_tokens",
+    "token_count_diff"
+  ],
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "selection": "mean validation macro F1",
+  "sklearn": "1.10.0"
+}
